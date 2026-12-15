@@ -1,0 +1,10 @@
+# Python 3.10 or newer. Stockfish is a separate program: install it so that `stockfish` runs in a terminal
+# (macOS: brew install stockfish; Linux: apt install stockfish; Windows: download it and add it to the PATH).
+opencv-python>=4.8
+mediapipe>=0.10.9
+torch>=2.0
+torchvision>=0.15
+chess>=1.10
+numpy
+matplotlib
+pyobjc-framework-AVFoundation; sys_platform == "darwin"

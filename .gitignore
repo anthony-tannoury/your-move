@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+.DS_Store
+
+# Training photos and crops (about 1.5 GB): record your own with train/record_game.py and train/make_crops.py.
+train/data/
+train/crops*/
+# train.py output. The app's model is resnet18_13_h5.pt in this folder.
+train/models/
+
+# Piece meshes, not used by the code
+models/
+piece_models/
